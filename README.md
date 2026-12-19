@@ -80,3 +80,10 @@ Acesse o código fonte: https://github.com/FrontEnd-Hospital-Challenge/IMREA-Cha
    git clone https://github.com/FrontEnd-Hospital-Challenge/IMREA-Challenge.git
 
 2. Abra o arquivo index.html em qualquer navegador moderno
+
+## 🔗 Demo e repositório
+
+- **Demo:** https://challenge-hospital-das-clinicas.vercel.app
+- **Repositório:** https://github.com/celoselado/Challenge-HospitalDasClinicas
+
+
